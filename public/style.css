@@ -1,0 +1,485 @@
+
+
+option {
+  
+  font-family: "Titillium Web", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+   
+  font-size: 1em;
+  padding: 0 1rem; 
+}
+
+.roboto {
+  
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+  font-size: 1.5em;
+}
+.titillium-web-regular {
+  font-family: "Titillium Web", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  margin: 2rem auto; 
+  font-size: 1em;
+  padding: 0 1rem; 
+}
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 10px 0;
+    margin-top: 40px;
+    font-size:0.5rem;
+    width: 100%;
+    left: 0;
+    bottom: 0;
+    
+}
+
+.column-q {
+  float: left;
+  width: 25%;
+  place-items: center;
+}
+
+.gc {
+  width: 80%;
+  float: none;
+}
+
+.column {
+  float: right;
+  width: 85%;
+  
+img {
+    width: 100%;
+    height: auto;
+    margin: 10px
+  }
+
+}
+.columnt {
+      float: left;
+      width: 50%;
+  }
+.centered {
+    text-align: center;
+    
+    
+}
+
+.sidebar {
+  float: left;
+  width: 15%;
+  text-align: center;
+}
+
+.column > * {
+  padding: 10% 20px 0px 20px;
+}
+
+.row {
+  vertical-align: middle;
+}
+
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+.header {
+    background-color: #333;
+    color: white;
+    padding: 20px;
+    margin: 40px 30px 40px 30px;
+    font-size: 2rem;
+    text-align: center;
+   
+
+}
+.navbar img {
+    height: 75px;
+    width: 75px;
+    margin-right: 90%;
+   
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #333;
+    padding: 20px 20px 10px 20px;
+    margin: -20px -20px 0px -20px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    height: 10%;
+}
+body {
+  padding-top:60px;
+}
+.vnavbar {
+  height: 100%;
+  width: 140px;
+  position: fixed;
+  z-index: 1;
+  
+  left: 0;
+  background-color: #444;
+  overflow-x: hidden; 
+  padding-top: 20px;
+  display: block;
+}
+
+.vnavbar ul {
+  padding: 6px 8px 6px 8px;
+  text-decoration: none;
+  font-size: 25px;
+  color: #818181;
+  display: block;
+}
+
+.nav-links li {
+    padding: 30px 10% 30px 10px;
+    
+        
+  }
+
+.nav-links li:hover {
+    background-color: #c07171;
+
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    position: fixed;
+    right: 10%;
+    
+  
+    
+    
+}
+.nav-links li a {
+    color: white;
+    font-weight: bold;
+    
+}
+
+.navbar h1 {
+    color: white;
+    font-weight: bold;
+    
+    margin-left: 30px;
+}
+
+.navbar h1 a:visited {
+  
+    color: white;
+    text-decoration: none;
+  
+}
+
+
+.hamburger {
+    display: none;
+}
+@media (max-width: 768px) {
+
+    .column-q {
+      float: left;
+      width: 100%;
+      place-items: center;
+    }
+
+
+    .sidebar {
+      float: left;
+      visibility: hidden;
+      width: 0%;
+      text-align: center;
+    }
+
+    .columnt {
+      float: none;
+      width: 100%;
+    }
+    .column {
+      float: none;
+      width: 100%;
+    }
+    
+      
+    
+    .hamburger:hover {
+        background-color: #c07171;
+      
+    }
+
+   
+
+    .nav-links {
+        display: none;
+        flex-direction: column;
+        position: fixed;
+        right: 10px;
+        top: 60px;
+        background-color: #111;
+    }
+    
+    .header {
+        background-color: #333;
+        color: white;
+        padding: 20px;
+        margin: 80px 30px 40px 30px;
+        font-size: 1rem;
+        text-align: center;
+        
+        
+      }
+    .hamburger {
+        display: block;
+        position: fixed;
+        top: 30px;
+        right: 20px;
+        padding: 5px 10px 5px 10px;
+        background-color: #111;
+        color: white;
+        font-size: 18px;
+    }
+    
+}
+.nav-links.active {
+    display: flex;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    
+}
+
+/* === Form Layout === */ 
+
+.form-page { 
+
+  max-width: 680px; 
+
+  margin: 2rem auto; 
+
+  padding: 0 1rem; 
+
+} 
+
+ 
+
+.form-group { 
+
+  display: flex; 
+
+  flex-direction: column; 
+
+  margin-bottom: 1.25rem; 
+
+} 
+
+label {
+    font-family: "Titillium Web", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    
+    font-size: 1em;
+    padding: 0 1rem; 
+}
+
+.form-group > label { 
+
+    font-family: "Titillium Web", sans-serif;
+    font-weight: 600;
+    font-style: normal;
+    
+    font-size: 1em;
+    padding: 0 1rem; 
+
+   
+
+} 
+
+ 
+
+.required { color: #c0392b; } 
+
+ 
+
+input[type="text"], 
+
+input[type="email"], 
+
+input[type="tel"], 
+
+input[type="number"], 
+
+input[type="date"], 
+
+select, 
+
+textarea { 
+
+  padding: 0.5rem 0.75rem; 
+
+  border: 1px solid #ccc; 
+
+  border-radius: 4px; 
+
+  font-size: 1rem; 
+
+  transition: border-color 0.2s; 
+
+} 
+
+input {
+  font-family: "Roboto", sans-serif;
+}
+
+input:focus, select:focus, textarea:focus { 
+
+  outline: none; 
+
+  border-color: #2e4a7a; 
+
+  box-shadow: 0 0 0 2px rgba(46,74,122,0.15); 
+
+} 
+
+ 
+
+fieldset { border: none; padding: 0; margin: 0 0 1.25rem; } 
+
+legend  { 
+  
+  
+  font-family: "Titillium Web", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+    
+  font-size: 1em;
+  padding: 0 1rem; 
+} 
+
+ 
+
+.radio-group, .checkbox-group { 
+
+  display: flex; 
+
+  align-items: center; 
+
+  gap: 0.5rem; 
+
+  margin-bottom: 0.4rem; 
+
+} 
+
+ 
+
+/* === Error & Hint Messages === */ 
+
+.error-msg { 
+
+  color: #c0392b; 
+
+  font-size: 0.875rem; 
+
+  margin-top: 0.25rem; 
+
+  display: none; 
+  
+  font-family: "Roboto", sans-serif;
+
+} 
+
+ 
+
+.hint { color: #666; font-size: 0.85rem; margin-top: 0.2rem; font-family: "Roboto", sans-sarif;} 
+
+ 
+
+/* === Buttons === */ 
+
+.form-buttons { display: flex; gap: 1rem; margin-top: 1.5rem; } 
+
+ 
+
+button[type="submit"] { 
+
+  background: #2e4a7a; 
+
+  color: white; 
+
+  border: none; 
+
+  padding: 0.65rem 1.5rem; 
+
+  border-radius: 4px; 
+
+  font-size: 1rem; 
+
+  cursor: pointer; 
+
+} 
+
+ 
+
+button[type="submit"]:hover { background: #1a3560; } 
+
+ 
+
+button[type="reset"] { 
+
+  background: transparent; 
+
+  border: 1px solid #aaa; 
+
+  padding: 0.65rem 1.5rem; 
+
+  border-radius: 4px; 
+
+  font-size: 1rem; 
+
+  cursor: pointer; 
+
+} 
+
+ 
+
+/* === Success Message === */ 
+
+.success-msg { 
+
+  background: #e8f8ee; 
+
+  border: 2px solid #1a6b3c; 
+
+  border-radius: 6px; 
+
+  padding: 2rem; 
+
+  text-align: center; 
+
+} 
+

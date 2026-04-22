@@ -1,23 +1,131 @@
 <!DOCTYPE html>
 <html>
+<!-- The responsive technique i used was image responsiveness, which is achieved through CSS media queries.  -->
+<!-- The images are set to a maximum width of 100% and height auto, allowing them to scale down on smaller  -->
+<!-- screens while maintaining their aspect ratio. Additionally, the layout of the page is designed to be flexible,  -->
+<!-- with a sidebar that can be hidden on smaller screens and a main content area that adjusts its width accordingly.  -->
+<!-- This ensures that the website remains user-friendly and visually appealing across different devices and screen sizes. -->
 
+<!--
+TYPOGRAPHY:
+- What Google Fonts did you choose and why? 
+    I chose titillium web and roboto, the first was already a font I had chosen for this site and roboto was what the 
+    internet said went well with it
+- How do they complement each other (font pairing)?
+    Both are designed for readability, bit titillium is more stylized, so is better for headings, and roboto is more simple,
+    differentiating it from the other one. They are both structured similarly.
+- What font weights did you use?
+    300 for roboto, 400 for titillium.
+- How did you make your typography responsive?
+    I made the fonts of the headers smaller for mobile, so they don't take up half the screen due to the large font, using 2rem -> 1rem
+ 
+IMAGES:
+- How did you optimize your images?
+    I added lazy loading, meaning they load faster on the screen.
+- What file types did you use and why?
+    I used .jpeg for the photos, as I don't have many of them so the better quality offsets the marginally slower performance.
+    For the logo I used .png so the background could be transparent.
+- How did you ensure your images are responsive?
+    I made the width of each image dependent on the size of the viewport, using percentages to scale them. 
+    That way they take up the right amount of space no matter the screen size.
+RESPONSIVE DESIGN:
+- What specific techniques did you use?
+    I used scalable font sizes (em and rem), along with scalable image widths (percentages), keeping the heights so they dont stretch wierdly. 
+- Where can these changes be seen on your site?
+    This can be seen in the headings and images on the home page.
+-->
 <head>
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&display=swap" rel="stylesheet">
     <title>Home</title>
+
 </head>
 
 <body>
-    <nav>
-
-        <a href="/">Home</a> |
-        <a href="/about">About</a> |
-        <a href="/contact">Contact</a>
-
+    <nav class="navbar">
+        <h1 class="titillium-web-regular" style="font-size: 2em"><a href="/">MAGPIE</a></h1>
+        <img src="./logo1.png" alt="Logo" class="logo">
+        <div class="hamburger" onclick="toggleMenu()">&#9776;</div>
+        <ul class="nav-links">
+            <li><a class="titillium-web-regular" href="/">Home</a></li>
+            <li><a class="titillium-web-regular" href="/about">About</a></li>
+            <li><a class="titillium-web-regular" href="/contact">Contact</a></li>
+        </ul>
     </nav>
-    <hr>
-    <h1>Welcome to My Website</h1>
+    
+  
+    
+    <div class = "row">
+        <div class = "sidebar">
+            
+            <nav class="vnavbar">
+                <h2 class = "centered titillium-web-regular" style="font-size: 20px">Navigation</h2>
+                <div class="hamburger" onclick="toggleMenu()">&#9776;</div>
+                <ul class="nav-links" style="right:auto;">
+                    <li><a class="titillium-web-regular" href="/">Home</a></li>
+                    <li><a class="titillium-web-regular" href="/about">About</a></li>
+                    <li><a class="titillium-web-regular" href="/contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class = "column">
+            <div class = "header titillium-web-regular">
+                <h1>Welcome to MAGPIE</h1>
+            </div>
+            <div class = "row">
+                <div class = "columnt">
+                    <h2 class = "centered titillium-web-regular" style="font-size: 2em">What is magpie?</h2>
+                    <p class="roboto">Magpie is a website where custom games can be found. It is for entertainment purposes, only seeking to distract the user from their own life. This is ultimately a simple way to pass the time and have fun. Each Game was designed specifically to waste your time, despite tehir seemingly unpolished feel. If you have any questions, please feel free to contact us.</p>
+                
+                </div>
+                <div class = "columnt">
+                    <img src="./download.png" alt="magpie" loading="lazy">
+                </div>
+            </div>
+        
+        
 
-    <p>This is my homepage.</p>
-
+            <div class="row">
+                <div class="column-q">
+                    <div class="gc">
+                        <img src="./mgpi1.jpg" alt="magpie" loading="lazy">
+                        <p class="roboto">this is a placeholder image</p>
+                    </div>
+                </div>
+                <div class="column-q">
+                    <div class="gc">
+                        <img src="./mgpi2.jpg" alt="magpie" loading="lazy">
+                        <p class="roboto">this is another placeholder image</p>
+                    </div>
+                </div>
+                <div class="column-q">
+                    <div class="gc">
+                        <img src="./mgpi3.jpg" alt="magpie" loading="lazy">
+                        <p class="roboto">this is a third placeholder image</p>
+                    </div>
+                </div>
+                <div class="column-q">
+                    <div class="gc">
+                        <img src="./mgpi4.jpg" alt="magpie" loading="lazy">
+                        <p class="roboto">this is a fourth placeholder image</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <p class="roboto">&copy; 2026 Magpie. All rights reserved.</p>
+    </footer>
+    <script>
+        
+        function toggleMenu() {
+            document.querySelector('.nav-links').classList.toggle('active');
+        }
+    </script>
 </body>
 
 </html>

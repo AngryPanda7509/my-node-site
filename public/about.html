@@ -2,23 +2,57 @@
 <html>
 
 <head>
+    <link rel="icon" href="favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" href="style.css">
     <title>About</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&family=Titillium+Web:ital,wght@0,200;0,300;0,400;0,600;0,700;0,900;1,200;1,300;1,400;1,600;1,700&display=swap" rel="stylesheet">
 </head>
 
 <body>
-    <nav>
-
-        <a href="/">Home</a> |
-        <a href="/about">About</a> |
-        <a href="/contact">Contact</a>
-
+    <nav class="navbar">
+        <h1 class="titillium-web-regular" style="font-size: 2em"><a href="/">MAGPIE</a></h1>
+        <img src="./logo1.png" alt="Logo" class="logo">
+        <div class="hamburger" onclick="toggleMenu()">&#9776;</div>
+        <ul class="nav-links">
+            <li><a class="titillium-web-regular" href="/">Home</a></li>
+            <li><a class="titillium-web-regular" href="/about">About</a></li>
+            <li><a class="titillium-web-regular" href="/contact">Contact</a></li>
+        </ul>
     </nav>
+    <div class = "row">
+        <div class = "sidebar">
+            
+            <nav class="vnavbar">
+                <h2 class = "centered titillium-web-regular" style="font-size: 20px">Navigation</h2>
+                <div class="hamburger" onclick="toggleMenu()">&#9776;</div>
+                <ul class="nav-links" style="right:auto;">
+                    <li><a class="titillium-web-regular" href="/">Home</a></li>
+                    <li><a class="titillium-web-regular" href="/about">About</a></li>
+                    <li><a class="titillium-web-regular" href="/contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+        <div class = "column">
+    
+   
 
-    <hr>
-    <h1>About Me</h1>
+    
+            <h1 class="header centered titillium-web-regular">About Magpie</h1>
 
-    <p>This page tells visitors about me.</p>
-
+            <p class="roboto">Magpie is designed with a responsive layout that adapts to different screen sizes, ensuring a good user experience on both desktop and mobile devices. This is achieved through the use of CSS media queries and flexible design principles. The games are meerly a sidepiece in comparasin to the emaculately designed webite itself. </p>
+        </div>
+    </div>
+    <footer>
+        <p class="roboto">&copy; 2026 Magpie. All rights reserved.</p>
+    </footer>
+    <script>
+        
+        function toggleMenu() {
+            document.querySelector('.nav-links').classList.toggle('active');
+        }
+    </script>
 </body>
 
 </html>
