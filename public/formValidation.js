@@ -193,3 +193,22 @@ function toggleMenu() {
     document.querySelector('.nav-links').classList.toggle('active');
   }
 
+
+
+const delay = ms => new Promise(resolve => setTimeout(resolve, ms));
+
+async function flashBang() {
+  const element = document.body;
+  
+  element.classList.add('animate-trigger');
+  void element.offsetWidth;
+  await delay(1000); // Wait for 1 second
+  
+  
+  
+  element.classList.remove('animate-trigger');
+  void element.offsetWidth;
+  console.log("BANG!");
+
+}
+

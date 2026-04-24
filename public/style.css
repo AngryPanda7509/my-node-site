@@ -1,8 +1,26 @@
+:root {
+  --primary-color: #333;
+  --secondary-color: #444;
+  --main-font: "Titillium Web", sans-serif;
+  --font-color: #fff;
+}
 
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opaciy:1;
+  }
+}
+
+.animate-trigger {
+  animation: fadeIn 1s ease-in;
+}
 
 option {
   
-  font-family: "Titillium Web", sans-serif;
+  font-family: var(--main-font);
   font-weight: 400;
   font-style: normal;
    
@@ -21,16 +39,17 @@ option {
   font-size: 1.5em;
 }
 .titillium-web-regular {
-  font-family: "Titillium Web", sans-serif;
+  font-family:  var(--main-font);
   font-weight: 400;
   font-style: normal;
   margin: 2rem auto; 
   font-size: 1em;
   padding: 0 1rem; 
+  
 }
 
 footer {
-    background-color: #333;
+    background-color: var(--primary-color);
     color: white;
     text-align: center;
     padding: 10px 0;
@@ -62,6 +81,12 @@ img {
     height: auto;
     margin: 10px
   }
+
+img:hover {
+  transform: scale(1.05) translateY(5px)
+}
+
+
 
 }
 .columnt {
@@ -95,8 +120,8 @@ img {
 }
 
 .header {
-    background-color: #333;
-    color: white;
+    background-color: var(--primary-color);
+    color: var(--font-color);
     padding: 20px;
     margin: 40px 30px 40px 30px;
     font-size: 2rem;
@@ -114,7 +139,7 @@ img {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background-color: #333;
+    background-color: var(--primary-color);
     padding: 20px 20px 10px 20px;
     margin: -20px -20px 0px -20px;
     position: fixed;
@@ -125,6 +150,9 @@ img {
 }
 body {
   padding-top:60px;
+  max-width: 100%;
+  overflow-x: hidden;
+ 
 }
 .vnavbar {
   height: 100%;
@@ -133,7 +161,7 @@ body {
   z-index: 1;
   
   left: 0;
-  background-color: #444;
+  background-color:  var(--secondary-color);
   overflow-x: hidden; 
   padding-top: 20px;
   display: block;
@@ -172,13 +200,13 @@ body {
     
 }
 .nav-links li a {
-    color: white;
+    color: var(--font-color);
     font-weight: bold;
     
 }
 
 .navbar h1 {
-    color: white;
+    color: var(--font-color);
     font-weight: bold;
     
     margin-left: 30px;
@@ -186,7 +214,7 @@ body {
 
 .navbar h1 a:visited {
   
-    color: white;
+    color: var(--font-color);
     text-decoration: none;
   
 }
@@ -239,8 +267,8 @@ body {
     }
     
     .header {
-        background-color: #333;
-        color: white;
+        background-color: var(--primary-color);
+        color: var(--font-color);
         padding: 20px;
         margin: 80px 30px 40px 30px;
         font-size: 1rem;
@@ -255,7 +283,7 @@ body {
         right: 20px;
         padding: 5px 10px 5px 10px;
         background-color: #111;
-        color: white;
+        color: var(--font-color);
         font-size: 18px;
     }
     
@@ -299,7 +327,7 @@ nav {
 } 
 
 label {
-    font-family: "Titillium Web", sans-serif;
+    font-family:  var(--main-font);
     font-weight: 400;
     font-style: normal;
     
@@ -309,7 +337,7 @@ label {
 
 .form-group > label { 
 
-    font-family: "Titillium Web", sans-serif;
+    font-family:  var(--main-font);
     font-weight: 600;
     font-style: normal;
     
@@ -373,7 +401,7 @@ fieldset { border: none; padding: 0; margin: 0 0 1.25rem; }
 legend  { 
   
   
-  font-family: "Titillium Web", sans-serif;
+  font-family: var(--main-font);
   font-weight: 600;
   font-style: normal;
     
